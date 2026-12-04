@@ -1,0 +1,1 @@
+This project file is follwoing The Odin Projects foundations course. So I now know exactly how to create a new Github repo and clone it onto my mac through the terminal and then open it in VSCODE. 
